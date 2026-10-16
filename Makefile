@@ -1,12 +1,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=traefik
-PKG_VERSION:=3.7.12
+PKG_VERSION:=3.7.15
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/traefik/traefik/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=2c9357ec5a191bf034da40943c9e32bd1f1aff8b458182b6ff7c0ab48afdef1f
+PKG_HASH:=083049f08949ed7c4fc3729294d9ee17c30775ba04fad7d974886f28cadfafdd
 
 PKG_MAINTAINER:=Julian Rossbach <contact@juffma.de>
 PKG_LICENSE:=MIT
