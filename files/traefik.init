@@ -53,6 +53,11 @@ start_service() {
 	procd_set_param stdout "$std_out"
 	procd_set_param stderr "$std_err"
 
+	append_env() {
+		procd_set_param env "$1"
+	}
+	config_list_foreach "config" env append_env
+
 	procd_close_instance
 }
 
